@@ -1,3 +1,5 @@
+##### [Databricks-essentials](https://app.notion.com/p/Databricks-essentials-4349458fed6780c8ae8bfa8bf4a4010c?source=copy_link) 
+
 ## Steps to Start Practicing in databricks Free Env. 
 
 1. create a resource group ( rg-dbk-learn )
